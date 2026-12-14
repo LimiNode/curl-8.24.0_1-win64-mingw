@@ -18,8 +18,10 @@ repository or pin was modified. No local patches or rebuilds were applied.
   This verifies the signature mathematically against the upstream-published
   key; independent signer identity and web-of-trust certification were not
   established (GnuPG TRUST_UNDEFINED).
-- Source release tag curl-8_24_0 resolves to
-  `c380a273054602bca11c99541e31e14b8570a5e4` in curl/curl.
+- Source release tag curl-8_24_0 in curl/curl: annotated tag object
+  `c380a273054602bca11c99541e31e14b8570a5e4`, peeled commit
+  `e84766b621302deca6061aa5687a24e73bfaabbe`. The source tag header
+  reports `8.24.0-DEV`; the distributed binary reports `8.24.0`.
 - BUILD-MANIFEST.txt and BUILD-HASHES.txt are preserved upstream metadata;
   the downstream probe is not a reproducible-build verification.
 
